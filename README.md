@@ -149,16 +149,15 @@ After execution, all reports will be generated automatically inside the Reports 
 
 ### Domain Admins
 
-![Domain Admins](Screenshots/07-Domain-Admins.png)
-
-### Reports Folder
-
-![Reports Folder](Screenshots/08-Reports-Folder.png)
+![Domain Admins](Screenshots/07-Domain-Admin.png)
 
 ### Dashboard Summary
 
-![Dashboard Summary](Screenshots/09-Dashboard-Summary.png)
+![Dashboard Summary](Screenshots/08-Dashboard-Summary.png)
 
+### Reports Folder
+
+ ![Reports Folder](Screenshots/09-Reports-Folder.png) 
 ---
 
 ## Skills Demonstrated

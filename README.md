@@ -108,7 +108,7 @@ Open Windows PowerShell as Administrator.
 Navigate to the Scripts folder.
 
 ```powershell
-cd C:\PowerShell-Automation\03-AD-User-Reporting\Scripts
+cd C:\PowerShell-Automation\02-AD-User-Reporting\Scripts
 ```
 
 Run the script.
